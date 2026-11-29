@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-11-28T15:00:38.153075+00:00",
+  "last_run": "2026-11-29T15:01:15.369983+00:00",
   "jobs": {
     "https://news.ycombinator.com/item?id=47987441": {
       "url": "https://news.ycombinator.com/item?id=47987441",
@@ -16219,7 +16219,7 @@
       "source": "JSearch:Jobright",
       "posted_at": "2026-11-04T00:00:00.000Z",
       "first_seen": "2026-10-10T11:53:30.518969+00:00",
-      "last_seen": "2026-11-28T15:00:38.153075+00:00"
+      "last_seen": "2026-11-29T15:01:15.369983+00:00"
     },
     "https://jobright.ai/jobs/info/6ac8f6a2d4a5a0370740ff4d": {
       "url": "https://jobright.ai/jobs/info/6ac8f6a2d4a5a0370740ff4d",
@@ -17147,9 +17147,9 @@
       "company": "jobs.ametek.com",
       "location": "Remote (per query)",
       "source": "SerpAPI:Google",
-      "posted_at": "7 hours ago",
+      "posted_at": "24 hours ago",
       "first_seen": "2026-10-22T11:08:04.740837+00:00",
-      "last_seen": "2026-10-23T10:59:11.644569+00:00"
+      "last_seen": "2026-11-29T15:01:15.369983+00:00"
     },
     "https://asabe.careerwebsite.com/jobs/": {
       "url": "https://asabe.careerwebsite.com/jobs/",
@@ -18129,7 +18129,7 @@
       "source": "JSearch:JobLeads",
       "posted_at": "2026-11-24T00:00:00.000Z",
       "first_seen": "2026-11-05T13:58:11.807107+00:00",
-      "last_seen": "2026-11-28T15:00:38.153075+00:00"
+      "last_seen": "2026-11-29T15:01:15.369983+00:00"
     },
     "https://www.indeed.com/viewjob?jk=557b2fa31c6c4904": {
       "url": "https://www.indeed.com/viewjob?jk=557b2fa31c6c4904",
@@ -18149,7 +18149,7 @@
       "source": "JSearch:Jobgether",
       "posted_at": "2026-11-03T00:00:00.000Z",
       "first_seen": "2026-11-05T13:58:11.807107+00:00",
-      "last_seen": "2026-11-28T15:00:38.153075+00:00"
+      "last_seen": "2026-11-29T15:01:15.369983+00:00"
     },
     "https://us.remotejobs.dedyn.io/job/fpga-development-engineer-67": {
       "url": "https://us.remotejobs.dedyn.io/job/fpga-development-engineer-67",
@@ -18197,9 +18197,9 @@
       "company": "System One, Inc.",
       "location": "Remote",
       "source": "JSearch:JobLeads",
-      "posted_at": "2026-10-27T00:00:00.000Z",
+      "posted_at": "2026-11-24T00:00:00.000Z",
       "first_seen": "2026-11-06T13:44:27.385455+00:00",
-      "last_seen": "2026-11-06T13:44:27.385455+00:00"
+      "last_seen": "2026-11-29T15:01:15.369983+00:00"
     },
     "https://www.linkedin.com/jobs/view/field-applications-engineer-fpga-specialist-at-arrow-electronics-4457027397": {
       "url": "https://www.linkedin.com/jobs/view/field-applications-engineer-fpga-specialist-at-arrow-electronics-4457027397",
@@ -18319,7 +18319,7 @@
       "source": "JSearch:JobLeads",
       "posted_at": "2026-11-18T00:00:00.000Z",
       "first_seen": "2026-11-08T12:44:01.967418+00:00",
-      "last_seen": "2026-11-28T15:00:38.153075+00:00"
+      "last_seen": "2026-11-29T15:01:15.369983+00:00"
     },
     "https://www.jobleads.com/us/job/remote-fpga-signal-processing-solutions-architect--minnesota--e6ee8b7715461b8b963c44a602ff62085": {
       "url": "https://www.jobleads.com/us/job/remote-fpga-signal-processing-solutions-architect--minnesota--e6ee8b7715461b8b963c44a602ff62085",
@@ -18359,7 +18359,7 @@
       "source": "JSearch:JobLeads",
       "posted_at": "2026-11-20T00:00:00.000Z",
       "first_seen": "2026-11-08T12:44:01.967418+00:00",
-      "last_seen": "2026-11-28T15:00:38.153075+00:00"
+      "last_seen": "2026-11-29T15:01:15.369983+00:00"
     },
     "https://jobright.ai/jobs/info/6adbd2c0389e06bb41ad4656": {
       "url": "https://jobright.ai/jobs/info/6adbd2c0389e06bb41ad4656",
@@ -18399,7 +18399,7 @@
       "source": "JSearch:Jobgether",
       "posted_at": "2026-11-05T00:00:00.000Z",
       "first_seen": "2026-11-09T15:07:00.879197+00:00",
-      "last_seen": "2026-11-28T15:00:38.153075+00:00"
+      "last_seen": "2026-11-29T15:01:15.369983+00:00"
     },
     "https://dailyremote.com/remote-job/sales-operations-coordinator-5892569": {
       "url": "https://dailyremote.com/remote-job/sales-operations-coordinator-5892569",
@@ -18669,7 +18669,7 @@
       "source": "JSearch:JobLeads",
       "posted_at": "2026-11-19T00:00:00.000Z",
       "first_seen": "2026-11-14T12:56:46.947594+00:00",
-      "last_seen": "2026-11-28T15:00:38.153075+00:00"
+      "last_seen": "2026-11-29T15:01:15.369983+00:00"
     },
     "https://remote.com/jobs/kepler-communications-c19on1sq/fpga-digital-design-engineer-6-month-contract-j18ro210": {
       "url": "https://remote.com/jobs/kepler-communications-c19on1sq/fpga-digital-design-engineer-6-month-contract-j18ro210",
@@ -19579,7 +19579,7 @@
       "source": "JSearch:Workable Jobs",
       "posted_at": "2026-11-22T00:00:00.000Z",
       "first_seen": "2026-11-24T16:56:30.301072+00:00",
-      "last_seen": "2026-11-28T15:00:38.153075+00:00"
+      "last_seen": "2026-11-29T15:01:15.369983+00:00"
     },
     "https://www.jobleads.com/us/job/senior-fpga-verification-engineer-radar-for-safer-aviation--united-states--e4c32dd29156672a85fe3504c8af58b0e": {
       "url": "https://www.jobleads.com/us/job/senior-fpga-verification-engineer-radar-for-safer-aviation--united-states--e4c32dd29156672a85fe3504c8af58b0e",
@@ -19589,7 +19589,7 @@
       "source": "JSearch:JobLeads",
       "posted_at": "2026-11-24T00:00:00.000Z",
       "first_seen": "2026-11-24T16:56:30.301072+00:00",
-      "last_seen": "2026-11-28T15:00:38.153075+00:00"
+      "last_seen": "2026-11-29T15:01:15.369983+00:00"
     },
     "https://www.jobleads.com/us/job/senior-asic-fpga-engineer-remote-defense-tech--scottsdale--e50ec1a8d95035c91dd70f42d03e5965c": {
       "url": "https://www.jobleads.com/us/job/senior-asic-fpga-engineer-remote-defense-tech--scottsdale--e50ec1a8d95035c91dd70f42d03e5965c",
@@ -19689,7 +19689,7 @@
       "source": "JSearch:Remote Rocketship",
       "posted_at": "2026-11-08T00:00:00.000Z",
       "first_seen": "2026-11-25T16:46:54.336955+00:00",
-      "last_seen": "2026-11-28T15:00:38.153075+00:00"
+      "last_seen": "2026-11-29T15:01:15.369983+00:00"
     },
     "https://www.jobleads.com/us/job/power-electronics-hardware-engineer-embedded-fpga--united-states--ec1e8666492fbb1dc0176bc06673736ac": {
       "url": "https://www.jobleads.com/us/job/power-electronics-hardware-engineer-embedded-fpga--united-states--ec1e8666492fbb1dc0176bc06673736ac",
@@ -19699,7 +19699,7 @@
       "source": "JSearch:JobLeads",
       "posted_at": "2026-11-20T00:00:00.000Z",
       "first_seen": "2026-11-25T16:46:54.336955+00:00",
-      "last_seen": "2026-11-28T15:00:38.153075+00:00"
+      "last_seen": "2026-11-29T15:01:15.369983+00:00"
     },
     "https://www.quantumjobs.us/job/senior-fpga-engineer-sdfsd": {
       "url": "https://www.quantumjobs.us/job/senior-fpga-engineer-sdfsd",
@@ -19879,7 +19879,7 @@
       "source": "JSearch:Trabajo.org",
       "posted_at": "2026-11-02T00:00:00.000Z",
       "first_seen": "2026-11-27T16:05:42.261315+00:00",
-      "last_seen": "2026-11-28T15:00:38.153075+00:00"
+      "last_seen": "2026-11-29T15:01:15.369983+00:00"
     },
     "https://haystackapp.io/jobs/3012bca6-ca84-4f7c-83cf-c578d8c1b3dc": {
       "url": "https://haystackapp.io/jobs/3012bca6-ca84-4f7c-83cf-c578d8c1b3dc",
@@ -19969,32 +19969,145 @@
       "source": "JSearch:JobLeads",
       "posted_at": "2026-11-25T00:00:00.000Z",
       "first_seen": "2026-11-28T15:00:38.153075+00:00",
-      "last_seen": "2026-11-28T15:00:38.153075+00:00"
+      "last_seen": "2026-11-29T15:01:15.369983+00:00"
+    },
+    "https://www.jobleads.com/us/job/remote-fpga-design-engineer-vivado-on-windows-expert--detroit--e12c4488888cb43408715567cdf105293": {
+      "url": "https://www.jobleads.com/us/job/remote-fpga-design-engineer-vivado-on-windows-expert--detroit--e12c4488888cb43408715567cdf105293",
+      "title": "Remote FPGA Design Engineer: Vivado on Windows Expert",
+      "company": "www.jobleads.com",
+      "location": "Remote (per query)",
+      "source": "SerpAPI:Google",
+      "posted_at": "20 hours ago",
+      "first_seen": "2026-11-29T15:01:15.369983+00:00",
+      "last_seen": "2026-11-29T15:01:15.369983+00:00"
+    },
+    "https://www.wearedevelopers.com/jobs/ext/4895045-embedded-design-engineer-fpga-academy": {
+      "url": "https://www.wearedevelopers.com/jobs/ext/4895045-embedded-design-engineer-fpga-academy",
+      "title": "Embedded Design Engineer - FPGA Academy",
+      "company": "www.wearedevelopers.com",
+      "location": "Remote (per query)",
+      "source": "SerpAPI:Google",
+      "posted_at": "18 hours ago",
+      "first_seen": "2026-11-29T15:01:15.369983+00:00",
+      "last_seen": "2026-11-29T15:01:15.369983+00:00"
+    },
+    "https://www.landed.jobs/companies/optiver": {
+      "url": "https://www.landed.jobs/companies/optiver",
+      "title": "Optiver careers: 110 open roles, 24% remote, pay from $107k",
+      "company": "www.landed.jobs",
+      "location": "Remote (per query)",
+      "source": "SerpAPI:Google",
+      "posted_at": "20 hours ago",
+      "first_seen": "2026-11-29T15:01:15.369983+00:00",
+      "last_seen": "2026-11-29T15:01:15.369983+00:00"
+    },
+    "https://www.shecodes.io/jobs/in/guernsey/flexible-hours?page=3": {
+      "url": "https://www.shecodes.io/jobs/in/guernsey/flexible-hours?page=3",
+      "title": "Jobs with flexible hours in Guernsey",
+      "company": "www.shecodes.io",
+      "location": "Remote (per query)",
+      "source": "SerpAPI:Google",
+      "posted_at": "20 hours ago",
+      "first_seen": "2026-11-29T15:01:15.369983+00:00",
+      "last_seen": "2026-11-29T15:01:15.369983+00:00"
+    },
+    "https://www.jobleads.com/nl/job/space-grade-digital-electronics-fpga-engineer--rotterdam--e0c97538b6440171fc3bfe6cdc085b963": {
+      "url": "https://www.jobleads.com/nl/job/space-grade-digital-electronics-fpga-engineer--rotterdam--e0c97538b6440171fc3bfe6cdc085b963",
+      "title": "Space-Grade Digital Electronics & FPGA Engineer",
+      "company": "www.jobleads.com",
+      "location": "Remote (per query)",
+      "source": "SerpAPI:Google",
+      "posted_at": "23 hours ago",
+      "first_seen": "2026-11-29T15:01:15.369983+00:00",
+      "last_seen": "2026-11-29T15:01:15.369983+00:00"
+    },
+    "https://jobgether.com/offer/6b0bf0f71870ab7f4cdaa7d3-eda-specialist---fully-remote-up-to-140-hr": {
+      "url": "https://jobgether.com/offer/6b0bf0f71870ab7f4cdaa7d3-eda-specialist---fully-remote-up-to-140-hr",
+      "title": "EDA Specialist - Fully Remote | Up to $140/hr at Mercor",
+      "company": "jobgether.com",
+      "location": "Remote (per query)",
+      "source": "SerpAPI:Google",
+      "posted_at": "5 hours ago",
+      "first_seen": "2026-11-29T15:01:15.369983+00:00",
+      "last_seen": "2026-11-29T15:01:15.369983+00:00"
+    },
+    "https://www.reddit.com/r/ElectricalEngineering/comments/1y7p5fw/what_are_the_skills_that_will_get_you_headhunted/": {
+      "url": "https://www.reddit.com/r/ElectricalEngineering/comments/1y7p5fw/what_are_the_skills_that_will_get_you_headhunted/",
+      "title": "What are the skills that will get you headhunted by ...",
+      "company": "www.reddit.com",
+      "location": "Remote (per query)",
+      "source": "SerpAPI:Google",
+      "posted_at": "",
+      "first_seen": "2026-11-29T15:01:15.369983+00:00",
+      "last_seen": "2026-11-29T15:01:15.369983+00:00"
+    },
+    "https://work.mercor.com/jobs/list_AAABofcbjzd6DwS3GRRA0bcA/cybersecurity-reverse-engineering-must-own-macbook?returnPath=/explore": {
+      "url": "https://work.mercor.com/jobs/list_AAABofcbjzd6DwS3GRRA0bcA/cybersecurity-reverse-engineering-must-own-macbook?returnPath=/explore",
+      "title": "Cybersecurity & Reverse Engineering (Must own MacBook)",
+      "company": "work.mercor.com",
+      "location": "Remote (per query)",
+      "source": "SerpAPI:Google",
+      "posted_at": "19 hours ago",
+      "first_seen": "2026-11-29T15:01:15.369983+00:00",
+      "last_seen": "2026-11-29T15:01:15.369983+00:00"
+    },
+    "https://www.jobleads.com/us/job/chip-design-expert-rtl-design-verification--united-states--e4b4d8169aef399110e966d1d0ff19de5": {
+      "url": "https://www.jobleads.com/us/job/chip-design-expert-rtl-design-verification--united-states--e4b4d8169aef399110e966d1d0ff19de5",
+      "title": "Chip Design Expert (RTL Design & Verification) - Mercor",
+      "company": "www.jobleads.com",
+      "location": "Remote (per query)",
+      "source": "SerpAPI:Google",
+      "posted_at": "23 hours ago",
+      "first_seen": "2026-11-29T15:01:15.369983+00:00",
+      "last_seen": "2026-11-29T15:01:15.369983+00:00"
+    },
+    "https://jobgether.com/offer/6b0bf0f71870ab7f4cdaa7d1-chip-design-engineer---ai-focus---ai-trainer": {
+      "url": "https://jobgether.com/offer/6b0bf0f71870ab7f4cdaa7d1-chip-design-engineer---ai-focus---ai-trainer",
+      "title": "Chip Design Engineer - AI Focus - AI Trainer at Mercor",
+      "company": "jobgether.com",
+      "location": "Remote (per query)",
+      "source": "SerpAPI:Google",
+      "posted_at": "3 hours ago",
+      "first_seen": "2026-11-29T15:01:15.369983+00:00",
+      "last_seen": "2026-11-29T15:01:15.369983+00:00"
+    },
+    "https://us.trabajo.org/job-2480-8147e866272ef81ff52b62031b097b35": {
+      "url": "https://us.trabajo.org/job-2480-8147e866272ef81ff52b62031b097b35",
+      "title": "Remote RTL High-Speed Digital Logic Engineer",
+      "company": "Sintegra Inc.",
+      "location": "Remote",
+      "source": "JSearch:Trabajo.org",
+      "posted_at": "2026-11-19T00:00:00.000Z",
+      "first_seen": "2026-11-29T15:01:15.369983+00:00",
+      "last_seen": "2026-11-29T15:01:15.369983+00:00"
     }
   },
   "currently_open_urls": [
     "https://apply.workable.com/trexquant/j/19FE136A75",
-    "https://haystackapp.io/jobs/3012bca6-ca84-4f7c-83cf-c578d8c1b3dc",
-    "https://jaabz.com/jobs/315415-fpga-engineer-intern-summer-2027-chicago",
     "https://jobgether.com/offer/6aea1a721c8aea01fb7afd33-fpga-verification-engineer",
     "https://jobgether.com/offer/6aecd97c1c8aea01fb892797-fpga-firmware-engineer-south-africa",
-    "https://jobright.ai/jobs/info/6a6432885c7e2d715ebaf871",
+    "https://jobgether.com/offer/6b0bf0f71870ab7f4cdaa7d1-chip-design-engineer---ai-focus---ai-trainer",
+    "https://jobgether.com/offer/6b0bf0f71870ab7f4cdaa7d3-eda-specialist---fully-remote-up-to-140-hr",
     "https://jobright.ai/jobs/info/6ac95760c3a8af9c54a0a64a",
-    "https://jobs.hireconsulting.com/portals/795be06a-aee1-4b36-82a2-01b04d33637b?facets=%5B%5B%22jobType%22%2C%5B%22Full+Time%22%2C%22Contract%22%2C%22Part+Time%22%5D%5D%2C%5B%22remoteType%22%2C%5B%22Remote+Available%22%2C%22On-Site%22%2C%22Full+Remote%22%2C%22Hybrid%22%5D%5D%2C%5B%22countryName%22%2C%5B%22United+States+of+America%22%5D%5D%5D",
-    "https://us.trabajo.org/job-2480-03ba72c567df81042ab0082c9f2f7979",
+    "https://jobs.ametek.com/go/Abaco/8908500/",
+    "https://us.trabajo.org/job-2480-8147e866272ef81ff52b62031b097b35",
     "https://us.trabajo.org/job-28643-44fef9b4d82a1b5a21b58dff2c1882e7",
-    "https://www.jobleads.com/us/job/fpga-design-engineer-vivado-expert-in-san-francisco--san-francisco--ef035457eb1af2806769ca22971ba7ca9",
-    "https://www.jobleads.com/us/job/fpga-intern-high-performance-computing-trading--needham--e940123d5f6a22a2ae33e86ed1bca60a7",
+    "https://work.mercor.com/jobs/list_AAABofcbjzd6DwS3GRRA0bcA/cybersecurity-reverse-engineering-must-own-macbook?returnPath=/explore",
+    "https://www.jobleads.com/nl/job/space-grade-digital-electronics-fpga-engineer--rotterdam--e0c97538b6440171fc3bfe6cdc085b963",
+    "https://www.jobleads.com/us/job/chip-design-expert-rtl-design-verification--united-states--e4b4d8169aef399110e966d1d0ff19de5",
     "https://www.jobleads.com/us/job/power-electronics-hardware-engineer-embedded-fpga--united-states--ec1e8666492fbb1dc0176bc06673736ac",
     "https://www.jobleads.com/us/job/remote-field-applications-engineer-fpga-ai-solutions--united-states--e0bb68109745ae753c99c80ed2c2472c2",
+    "https://www.jobleads.com/us/job/remote-fpga-design-engineer-vivado-on-windows-expert--detroit--e12c4488888cb43408715567cdf105293",
     "https://www.jobleads.com/us/job/remote-fpga-developer-ultra-low-latency-trading--united-states--e146474c10eb950dce275b9e44a3b68f2",
     "https://www.jobleads.com/us/job/remote-fpga-development-engineer-aerospace-safety-mid--united-states--e207dbf4f6cb6113dc847b844db466797",
     "https://www.jobleads.com/us/job/remote-fpga-engineer-hardware-platform-tools-lead--united-states--e2854731663d93fc2bf9293257ad2be34",
     "https://www.jobleads.com/us/job/remote-fpga-firmware-intern-space-tech--reston--e6544bbd9c924decc829ef01453081a18",
+    "https://www.jobleads.com/us/job/senior-design-engineer-asic-fpga-remote-6m-contract--el-segundo--e862ea0f93fbfc01069738b20411013ad",
     "https://www.jobleads.com/us/job/senior-fpga-verification-engineer-radar-for-safer-aviation--united-states--e4c32dd29156672a85fe3504c8af58b0e",
-    "https://www.jobs24.co.uk/job/security-firmware-fpga-engineer-127814205",
-    "https://www.levels.fyi/jobs?jobId=3s6v5pkvzoniz",
+    "https://www.landed.jobs/companies/optiver",
+    "https://www.reddit.com/r/ElectricalEngineering/comments/1y7p5fw/what_are_the_skills_that_will_get_you_headhunted/",
     "https://www.remoterocketship.com/us/company/gevernova/jobs/lead-fpga-development-engineer-united-states-remote-3/",
-    "https://www.ziprecruiter.com/c/cullerton-group/Job/Senior-FPGA-Embedded-Linux-Engineer/-in-Chicago,IL?jid=d992d2f06fb0e295"
+    "https://www.shecodes.io/jobs/in/guernsey/flexible-hours?page=3",
+    "https://www.wearedevelopers.com/jobs/ext/4895045-embedded-design-engineer-fpga-academy"
   ]
 }
