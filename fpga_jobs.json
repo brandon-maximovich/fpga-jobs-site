@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-25T13:01:28.021322+00:00",
+  "last_run": "2026-12-26T12:23:52.912450+00:00",
   "jobs": {
     "https://news.ycombinator.com/item?id=47987441": {
       "url": "https://news.ycombinator.com/item?id=47987441",
@@ -20319,7 +20319,7 @@
       "source": "JSearch:JobLeads",
       "posted_at": "2026-12-01T00:00:00.000Z",
       "first_seen": "2026-12-03T06:11:52.422254+00:00",
-      "last_seen": "2026-12-21T14:11:21.276288+00:00"
+      "last_seen": "2026-12-26T12:23:52.912450+00:00"
     },
     "https://talents.vaia.com/companies/tenstorrent/santa-clara/staff-engineer-soc-rtl-design-266213459/": {
       "url": "https://talents.vaia.com/companies/tenstorrent/santa-clara/staff-engineer-soc-rtl-design-266213459/",
@@ -20749,7 +20749,7 @@
       "source": "JSearch:JobLeads",
       "posted_at": "2026-12-01T00:00:00.000Z",
       "first_seen": "2026-12-07T18:23:58.624200+00:00",
-      "last_seen": "2026-12-09T19:56:23.053627+00:00"
+      "last_seen": "2026-12-26T12:23:52.912450+00:00"
     },
     "https://jobs.ashbyhq.com/radiant-industries/a7d4c348-5760-40be-8d10-8f2f868ea446": {
       "url": "https://jobs.ashbyhq.com/radiant-industries/a7d4c348-5760-40be-8d10-8f2f868ea446",
@@ -21079,7 +21079,7 @@
       "source": "JSearch:JobLeads",
       "posted_at": "2026-12-10T00:00:00.000Z",
       "first_seen": "2026-12-11T22:51:04.992467+00:00",
-      "last_seen": "2026-12-25T13:01:28.021322+00:00"
+      "last_seen": "2026-12-26T12:23:52.912450+00:00"
     },
     "https://www.indeed.com/viewjob?jk=1c6e42c6ee0ab457": {
       "url": "https://www.indeed.com/viewjob?jk=1c6e42c6ee0ab457",
@@ -21089,7 +21089,7 @@
       "source": "JSearch:Indeed",
       "posted_at": "2026-12-08T00:00:00.000Z",
       "first_seen": "2026-12-11T22:51:04.992467+00:00",
-      "last_seen": "2026-12-25T13:01:28.021322+00:00"
+      "last_seen": "2026-12-26T12:23:52.912450+00:00"
     },
     "https://jobright.ai/jobs/info/6b1d7946ca2a1f46a5946d57": {
       "url": "https://jobright.ai/jobs/info/6b1d7946ca2a1f46a5946d57",
@@ -21569,7 +21569,7 @@
       "source": "JSearch:RemoteFront",
       "posted_at": "2026-11-28T00:00:00.000Z",
       "first_seen": "2026-12-16T01:54:07.951841+00:00",
-      "last_seen": "2026-12-25T13:01:28.021322+00:00"
+      "last_seen": "2026-12-26T12:23:52.912450+00:00"
     },
     "https://embedded.jobs/job/FPGA-Engineer-Aerospace-with-Ramon-Space-02cb30": {
       "url": "https://embedded.jobs/job/FPGA-Engineer-Aerospace-with-Ramon-Space-02cb30",
@@ -21849,7 +21849,7 @@
       "source": "JSearch:JobLeads",
       "posted_at": "2026-12-14T00:00:00.000Z",
       "first_seen": "2026-12-18T11:57:44.329078+00:00",
-      "last_seen": "2026-12-25T13:01:28.021322+00:00"
+      "last_seen": "2026-12-26T12:23:52.912450+00:00"
     },
     "https://wearedistributed.org/job/sr-fpga-design-engineer-radar": {
       "url": "https://wearedistributed.org/job/sr-fpga-design-engineer-radar",
@@ -22069,7 +22069,7 @@
       "source": "JSearch:RemoteFront",
       "posted_at": "2026-12-12T00:00:00.000Z",
       "first_seen": "2026-12-20T11:37:04.839789+00:00",
-      "last_seen": "2026-12-25T13:01:28.021322+00:00"
+      "last_seen": "2026-12-26T12:23:52.912450+00:00"
     },
     "https://www.simplyhired.co.uk/job/o2Hdg1j5FSc6QhJdjU3UHJv7mtgtVKkRrdXXEWzhjdHFn5rrZQZOOQ": {
       "url": "https://www.simplyhired.co.uk/job/o2Hdg1j5FSc6QhJdjU3UHJv7mtgtVKkRrdXXEWzhjdHFn5rrZQZOOQ",
@@ -22299,7 +22299,7 @@
       "source": "JSearch:Jobs By Workable",
       "posted_at": "2026-12-13T00:00:00.000Z",
       "first_seen": "2026-12-23T13:04:51.007286+00:00",
-      "last_seen": "2026-12-25T13:01:28.021322+00:00"
+      "last_seen": "2026-12-26T12:23:52.912450+00:00"
     },
     "https://www.jobleads.com/us/job/remote-embedded-systems-solutions-engineer-fpga-rf--austin--ee1a87fe2d51df1635933d3e1a2b456ed": {
       "url": "https://www.jobleads.com/us/job/remote-embedded-systems-solutions-engineer-fpga-rf--austin--ee1a87fe2d51df1635933d3e1a2b456ed",
@@ -22339,7 +22339,7 @@
       "source": "JSearch:JobLeads",
       "posted_at": "2026-12-11T00:00:00.000Z",
       "first_seen": "2026-12-23T13:04:51.007286+00:00",
-      "last_seen": "2026-12-25T13:01:28.021322+00:00"
+      "last_seen": "2026-12-26T12:23:52.912450+00:00"
     },
     "https://careervault.io/id/remote/cerebras-111528/design/staff-rtl-design-engineer-remote-sunnyvale-ca-5383593/": {
       "url": "https://careervault.io/id/remote/cerebras-111528/design/staff-rtl-design-engineer-remote-sunnyvale-ca-5383593/",
@@ -22557,9 +22557,9 @@
       "company": "CS GROUP - USA",
       "location": "Remote",
       "source": "JSearch:JobLeads",
-      "posted_at": "2026-12-25T00:00:00.000Z",
+      "posted_at": "2026-12-24T00:00:00.000Z",
       "first_seen": "2026-12-25T13:01:28.021322+00:00",
-      "last_seen": "2026-12-25T13:01:28.021322+00:00"
+      "last_seen": "2026-12-26T12:23:52.912450+00:00"
     },
     "https://www.tealhq.com/job/principal-engineer-fpga-asic-design_7ea1ac1a555e04c2da5beb5a0d37e8daeb37c": {
       "url": "https://www.tealhq.com/job/principal-engineer-fpga-asic-design_7ea1ac1a555e04c2da5beb5a0d37e8daeb37c",
@@ -22569,35 +22569,108 @@
       "source": "JSearch:Teal",
       "posted_at": "2026-12-07T00:00:00.000Z",
       "first_seen": "2026-12-25T13:01:28.021322+00:00",
-      "last_seen": "2026-12-25T13:01:28.021322+00:00"
+      "last_seen": "2026-12-26T12:23:52.912450+00:00"
+    },
+    "https://www.fpgajobs.com/company/k2-space/job/senior-fpga-prototyping-engineer/M0hXqkWcIg/": {
+      "url": "https://www.fpgajobs.com/company/k2-space/job/senior-fpga-prototyping-engineer/M0hXqkWcIg/",
+      "title": "Senior FPGA Prototyping Engineer at K2 Space",
+      "company": "www.fpgajobs.com",
+      "location": "Remote (per query)",
+      "source": "SerpAPI:Google",
+      "posted_at": "9 hours ago",
+      "first_seen": "2026-12-26T12:23:52.912450+00:00",
+      "last_seen": "2026-12-26T12:23:52.912450+00:00"
+    },
+    "https://www.jobleads.com/us/job/remote-fpga-signal-processing-solutions-architect--illinois--e27bd1f145242d035e31b7aca5a135b54": {
+      "url": "https://www.jobleads.com/us/job/remote-fpga-signal-processing-solutions-architect--illinois--e27bd1f145242d035e31b7aca5a135b54",
+      "title": "Remote FPGA Signal Processing Solutions Architect | Illinois",
+      "company": "www.jobleads.com",
+      "location": "Remote (per query)",
+      "source": "SerpAPI:Google",
+      "posted_at": "18 hours ago",
+      "first_seen": "2026-12-26T12:23:52.912450+00:00",
+      "last_seen": "2026-12-26T12:23:52.912450+00:00"
+    },
+    "https://jobgether.com/remote-jobs/hardware-engineer": {
+      "url": "https://jobgether.com/remote-jobs/hardware-engineer",
+      "title": "Find Remote Hardware Engineer Jobs | 50+ Open Positions",
+      "company": "jobgether.com",
+      "location": "Remote (per query)",
+      "source": "SerpAPI:Google",
+      "posted_at": "3 hours ago",
+      "first_seen": "2026-12-26T12:23:52.912450+00:00",
+      "last_seen": "2026-12-26T12:23:52.912450+00:00"
+    },
+    "https://www.fpgajobs.com/company/k2-space/job/senior-post-silicon-validation-engineer/r81W36OYGA/": {
+      "url": "https://www.fpgajobs.com/company/k2-space/job/senior-post-silicon-validation-engineer/r81W36OYGA/",
+      "title": "Senior Post-Silicon Validation Engineer at K2 Space",
+      "company": "www.fpgajobs.com",
+      "location": "Remote (per query)",
+      "source": "SerpAPI:Google",
+      "posted_at": "7 hours ago",
+      "first_seen": "2026-12-26T12:23:52.912450+00:00",
+      "last_seen": "2026-12-26T12:23:52.912450+00:00"
+    },
+    "https://www.jobleads.com/es/job/remote-satellite-fpga-engineer-space-imaging-avionics--spain--eb92a5ba428fa1c974cf4e9a155e07682": {
+      "url": "https://www.jobleads.com/es/job/remote-satellite-fpga-engineer-space-imaging-avionics--spain--eb92a5ba428fa1c974cf4e9a155e07682",
+      "title": "Remote Satellite FPGA Engineer — Space Imaging & ...",
+      "company": "www.jobleads.com",
+      "location": "Remote (per query)",
+      "source": "SerpAPI:Google",
+      "posted_at": "15 hours ago",
+      "first_seen": "2026-12-26T12:23:52.912450+00:00",
+      "last_seen": "2026-12-26T12:23:52.912450+00:00"
+    },
+    "https://www.weekday.works/jobs/embedded-systems-jobs": {
+      "url": "https://www.weekday.works/jobs/embedded-systems-jobs",
+      "title": "850+ Embedded Systems & VLSI Jobs (Dec 2026) - Weekday",
+      "company": "www.weekday.works",
+      "location": "Remote (per query)",
+      "source": "SerpAPI:Google",
+      "posted_at": "14 hours ago",
+      "first_seen": "2026-12-26T12:23:52.912450+00:00",
+      "last_seen": "2026-12-26T12:23:52.912450+00:00"
+    },
+    "https://us.trabajo.org/job-2283-8943527a3910e659386d095098064ae8": {
+      "url": "https://us.trabajo.org/job-2283-8943527a3910e659386d095098064ae8",
+      "title": "Space Systems FPGA Architect | Remote Sensing",
+      "company": "Sandia Corporation",
+      "location": "Remote",
+      "source": "JSearch:Trabajo.org",
+      "posted_at": "2026-12-23T00:00:00.000Z",
+      "first_seen": "2026-12-26T12:23:52.912450+00:00",
+      "last_seen": "2026-12-26T12:23:52.912450+00:00"
+    },
+    "https://www.jobleads.com/us/job/remote-ai-hardware-fpga-prototyping-engineer--united-states--e1b4d0fb809818b8a0208686a8dd58130": {
+      "url": "https://www.jobleads.com/us/job/remote-ai-hardware-fpga-prototyping-engineer--united-states--e1b4d0fb809818b8a0208686a8dd58130",
+      "title": "Remote AI Hardware FPGA Prototyping Engineer",
+      "company": "Acceler8",
+      "location": "Remote",
+      "source": "JSearch:JobLeads",
+      "posted_at": "2026-12-07T00:00:00.000Z",
+      "first_seen": "2026-12-26T12:23:52.912450+00:00",
+      "last_seen": "2026-12-26T12:23:52.912450+00:00"
     }
   },
   "currently_open_urls": [
     "https://apply.workable.com/infleqtion/j/949408D424",
-    "https://devglobaljobs.com/jobs/detail/187603726",
-    "https://jobgether.com/offer/6b2de38929a150d735a5cdcc-senior-fpga-prototyping-engineer",
-    "https://jobgether.com/remote-jobs/firmware-engineer",
-    "https://jobright.ai/jobs/info/6abab98aee0b348be729b1f1",
-    "https://jobright.ai/jobs/info/6b2d94d41ed0bb0535071b6d",
-    "https://jobs.frontdoordefense.com/organizations/brincdrones/jobs/principal-embedded-software-engineer-imaging-video--83bbdf8a-8352-4c2c-8985-0d3f99d16970",
-    "https://us.trabajo.org/job-2439-5f1c2f2e08136c7a679655baa10369b0",
-    "https://www.electronicsbrief.com/electronics-jobs",
-    "https://www.facebook.com/sandvik/posts/join-our-team-of-engaged-people-our-global-high-tech-engineering-group-continues/1652340390251129/",
+    "https://jobgether.com/remote-jobs/hardware-engineer",
+    "https://us.trabajo.org/job-2283-8943527a3910e659386d095098064ae8",
+    "https://www.fpgajobs.com/company/k2-space/job/senior-fpga-prototyping-engineer/M0hXqkWcIg/",
+    "https://www.fpgajobs.com/company/k2-space/job/senior-post-silicon-validation-engineer/r81W36OYGA/",
     "https://www.indeed.com/viewjob?jk=1c6e42c6ee0ab457",
-    "https://www.indeed.com/viewjob?jk=d1f7ba1aa97bbc33",
-    "https://www.jobleads.com/fr/job/quantum-computing-embedded-fpga-engineer-remote-up-to-4-days--grenoble--efdbb0ed1cf8d866372a0b697b4e3a84c",
-    "https://www.jobleads.com/us/job/computer-engineering-expert-ai-content-specialist--united-states--eb3661d254232bea775af335a6f16ea25",
+    "https://www.jobleads.com/es/job/remote-satellite-fpga-engineer-space-imaging-avionics--spain--eb92a5ba428fa1c974cf4e9a155e07682",
+    "https://www.jobleads.com/us/job/fpga-design-verification-engineer-us-only-in-austin--austin--e7ec367ed9348c19c2ea13f5bbff24818",
+    "https://www.jobleads.com/us/job/fpga-embedded-firmware-engineer-power-sic-remote--raleigh--e36b8b629b9d186c0d1894767a7541681",
     "https://www.jobleads.com/us/job/lead-engineer-fpga-design-advanced-technology-solutions--united-states--e4e57e2e1701667021d1d423077e8dad3",
     "https://www.jobleads.com/us/job/remote-aerospace-fpga-verification-engineer-do-254--platteville--e858a965206e6473b4bf7f8ddb5925e15",
-    "https://www.jobleads.com/us/job/remote-embedded-systems-solutions-engineer-fpga-rf--austin--ee1a87fe2d51df1635933d3e1a2b456ed",
-    "https://www.jobleads.com/us/job/remote-fpga-architect-for-a-nasa-space-mission--las-vegas--e8691b839605c80d201c828c925d8a0dd",
+    "https://www.jobleads.com/us/job/remote-ai-hardware-fpga-prototyping-engineer--united-states--e1b4d0fb809818b8a0208686a8dd58130",
     "https://www.jobleads.com/us/job/remote-fpga-rtl-lead-video-digital-processing--iowa--e084a8131d71416d73505962f618b3d95",
-    "https://www.jobleads.com/us/job/remote-fpga-signal-processing-solutions-architect--austin--eee6f153f360399bcf0f8f16ad4c5c07d",
-    "https://www.jobleads.com/us/job/remote-fpga-signal-processing-solutions-architect--sacramento--e81343ddb2e12de55e32ee27073ce4850",
+    "https://www.jobleads.com/us/job/remote-fpga-signal-processing-solutions-architect--illinois--e27bd1f145242d035e31b7aca5a135b54",
     "https://www.jobleads.com/us/job/remote-senior-asic-soc-verification-engineer-c-teal-truss--nashville--e5fca568531d4f8da00e8cfa39d837c74",
-    "https://www.nextstepsystems.com/job/fpga-electrical-engineer-work-from-home/",
     "https://www.remotefront.com/remote-jobs/cerebras-systems-lead-rtl-design-engineer-zld2s",
     "https://www.remotefront.com/remote-jobs/mathworks-senior-product-engineer-fpga-asic-djve2",
-    "https://www.tealhq.com/job/principal-engineer-fpga-asic-design_7ea1ac1a555e04c2da5beb5a0d37e8daeb37c"
+    "https://www.tealhq.com/job/principal-engineer-fpga-asic-design_7ea1ac1a555e04c2da5beb5a0d37e8daeb37c",
+    "https://www.weekday.works/jobs/embedded-systems-jobs"
   ]
 }
